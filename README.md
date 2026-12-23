@@ -30,6 +30,10 @@ Links were HTTP-checked on 2026-12-23. A few major sites (e.g. Claude, DeepSeek,
 - [Poe](https://poe.com/) — One interface for many models (GPT, Claude, Llama, and more) plus user-made bots. Free tier gives a daily points allowance; top models cost more points.
 - [Qwen Chat](https://chat.qwen.ai/) — Alibaba's Qwen models for chat, coding, and reasoning. Free with an account; models also open-weight.
 
+- [Seb AI](https://sebaioffical.lovable.app) — AI chatbot by Seb AI Inc with free S1Mini, S1, S1Pro, S2, Coder and S3 models, plus premium S4 and S4.1. Free tier available.
+
+
+
 ## Image Generation
 
 - [Adobe Firefly](https://firefly.adobe.com/) — Adobe's commercially-safe image generator, integrated with Creative Cloud. Free tier gives a monthly allowance of generative credits.
